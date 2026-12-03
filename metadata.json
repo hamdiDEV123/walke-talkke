@@ -1,0 +1,6 @@
+{
+  "name": "على الهوا | ESP32 Radio Lab",
+  "description": "مختبر تفاعلي ثلاثي الأبعاد وجهاز قياس اتصالات لعرض ومناقشة مشروع واكي توكي يعتمد على ESP32 وبروتوكول ESP-NOW، مع محاكاة صوتية 16kHz وفحص الحزم وربط USB مباشر.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
